@@ -1,10 +1,13 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" class="dark">
+<html lang="en" dir="ltr" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ترزي الحجاز | Tarzi Elhegaz</title>
+  <title>Tarzi Elhegaz | ترزي الحجاز</title>
+  <link rel="icon" type="image/jpeg" href="logo.jpg" />
+  <link rel="shortcut icon" type="image/jpeg" href="logo.jpg" />
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body class="bg-zinc-950 text-zinc-100 min-h-screen flex flex-col">
@@ -13,34 +16,34 @@
   <header class="sticky top-0 z-50 glass-nav bg-zinc-950/80 border-b border-zinc-800/80">
     <div class="max-w-6xl mx-auto px-4 h-20 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-3">
-        <img src="logo.jpg" alt="ترزي الحجاز" class="w-11 h-11 rounded-full object-cover border border-amber-500/50" />
+        <img src="logo.jpg" alt="Tarzi Elhegaz" class="w-11 h-11 rounded-full object-cover border border-amber-500/50" />
         <div>
-          <h1 class="font-extrabold text-lg leading-none gold-text" data-i18n="brand">ترزي الحجاز</h1>
-          <p class="text-xs text-zinc-400 mt-1" data-i18n="brandSub">للتفصيل الراقي والبدل الرجالي</p>
+          <h1 class="font-extrabold text-lg leading-none gold-text" data-i18n="brand">Tarzi Elhegaz</h1>
+          <p class="text-xs text-zinc-400 mt-1" data-i18n="brandSub">Bespoke Men's Tailoring</p>
         </div>
       </a>
 
       <nav class="hidden md:flex items-center gap-6 text-sm font-semibold">
-        <a href="index.html" class="text-amber-400" data-i18n="navHome">الرئيسية</a>
-        <a href="services.html" class="text-zinc-300 hover:text-amber-400 transition" data-i18n="navServices">الخدمات</a>
-        <a href="gallery.html" class="text-zinc-300 hover:text-amber-400 transition" data-i18n="navGallery">معرض الأعمال</a>
-        <a href="about.html" class="text-zinc-300 hover:text-amber-400 transition" data-i18n="navAbout">عن المحل</a>
-        <a href="booking.html" class="px-4 py-2 rounded-full bg-amber-500 text-zinc-950 font-bold hover:bg-amber-400 transition" data-i18n="navBooking">حجز موعد</a>
-        <button id="langToggle" class="px-3 py-1.5 rounded-lg border border-zinc-700 text-xs hover:border-amber-500 transition">EN</button>
+        <a href="index.html" class="text-amber-400 flex items-center gap-1.5"><i class="fa-solid fa-house text-xs"></i> <span data-i18n="navHome">Home</span></a>
+        <a href="services.html" class="text-zinc-300 hover:text-amber-400 transition flex items-center gap-1.5"><i class="fa-solid fa-scissors text-xs"></i> <span data-i18n="navServices">Services</span></a>
+        <a href="gallery.html" class="text-zinc-300 hover:text-amber-400 transition flex items-center gap-1.5"><i class="fa-solid fa-images text-xs"></i> <span data-i18n="navGallery">Gallery</span></a>
+        <a href="about.html" class="text-zinc-300 hover:text-amber-400 transition flex items-center gap-1.5"><i class="fa-solid fa-circle-info text-xs"></i> <span data-i18n="navAbout">About & Contact</span></a>
+        <a href="booking.html" class="px-4 py-2 rounded-full bg-amber-500 text-zinc-950 font-bold hover:bg-amber-400 transition flex items-center gap-1.5"><i class="fa-solid fa-calendar-check"></i> <span data-i18n="navBooking">Book Now</span></a>
+        <button id="langToggle" class="px-3 py-1.5 rounded-lg border border-zinc-700 text-xs hover:border-amber-500 transition flex items-center gap-1.5"><i class="fa-solid fa-globe"></i> <span>عربي</span></button>
       </nav>
 
       <div class="flex items-center gap-2 md:hidden">
-        <button id="langToggleMobile" onclick="document.getElementById('langToggle').click()" class="px-2.5 py-1.5 rounded-lg border border-zinc-700 text-xs">AR/EN</button>
-        <button id="mobileMenuBtn" class="p-2 rounded-lg border border-zinc-800 text-zinc-200">☰</button>
+        <button onclick="document.getElementById('langToggle').click()" class="px-2.5 py-1.5 rounded-lg border border-zinc-700 text-xs flex items-center gap-1"><i class="fa-solid fa-globe"></i> AR/EN</button>
+        <button id="mobileMenuBtn" class="p-2 rounded-lg border border-zinc-800 text-zinc-200"><i class="fa-solid fa-bars"></i></button>
       </div>
     </div>
 
     <div id="mobileMenu" class="hidden md:hidden bg-zinc-900 border-b border-zinc-800 px-4 py-4 space-y-3 text-sm font-semibold">
-      <a href="index.html" class="block text-amber-400" data-i18n="navHome">الرئيسية</a>
-      <a href="services.html" class="block text-zinc-300" data-i18n="navServices">الخدمات</a>
-      <a href="gallery.html" class="block text-zinc-300" data-i18n="navGallery">معرض الأعمال</a>
-      <a href="about.html" class="block text-zinc-300" data-i18n="navAbout">عن المحل</a>
-      <a href="booking.html" class="block text-amber-400" data-i18n="navBooking">حجز موعد</a>
+      <a href="index.html" class="block text-amber-400"><i class="fa-solid fa-house w-5"></i> <span data-i18n="navHome">Home</span></a>
+      <a href="services.html" class="block text-zinc-300"><i class="fa-solid fa-scissors w-5"></i> <span data-i18n="navServices">Services</span></a>
+      <a href="gallery.html" class="block text-zinc-300"><i class="fa-solid fa-images w-5"></i> <span data-i18n="navGallery">Gallery</span></a>
+      <a href="about.html" class="block text-zinc-300"><i class="fa-solid fa-circle-info w-5"></i> <span data-i18n="navAbout">About & Contact</span></a>
+      <a href="booking.html" class="block text-amber-400"><i class="fa-solid fa-calendar-check w-5"></i> <span data-i18n="navBooking">Book Now</span></a>
     </div>
   </header>
 
@@ -48,37 +51,40 @@
   <main class="flex-1">
     <section class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center animate-fade-up">
       <div>
-        <span class="inline-block px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold mb-6" data-i18n="heroBadge">
-          خياطة يدوية وتفصيل حسب المقاس
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold mb-6">
+          <i class="fa-solid fa-award"></i>
+          <span data-i18n="heroBadge">Handcrafted & Custom Fit Tailoring</span>
         </span>
         <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">
-          <span data-i18n="heroTitle">أناقتك تبدأ من </span>
-          <span class="gold-text" data-i18n="heroTitleGold">تفصيل مضبوط</span>
+          <span data-i18n="heroTitle">Your Elegance Starts With a </span>
+          <span class="gold-text" data-i18n="heroTitleGold">Perfect Fit</span>
         </h2>
         <p class="text-zinc-400 text-lg leading-relaxed mb-8" data-i18n="heroDesc">
-          في ترزي الحجاز بنهتم بأدق تفاصيل البدلة، القميص، والبنطلون عشان تطلع بأفضل إطلالة كلاسيك أو كاجوال بمقاسك بالمللي.
+          At Tarzi Elhegaz, we focus on every detail of your suit, shirt, and trousers to deliver a sharp classic or modern look tailored precisely to you.
         </p>
         <div class="flex flex-wrap gap-4">
-          <a href="booking.html" class="px-7 py-3.5 rounded-full bg-amber-500 text-zinc-950 font-bold hover:bg-amber-400 transition" data-i18n="btnBook">
-            احجز مقاسك الآن
+          <a href="booking.html" class="px-7 py-3.5 rounded-full bg-amber-500 text-zinc-950 font-bold hover:bg-amber-400 transition inline-flex items-center gap-2">
+            <i class="fa-solid fa-ruler-combined"></i>
+            <span data-i18n="btnBook">Book a Fitting</span>
           </a>
-          <a href="gallery.html" class="px-7 py-3.5 rounded-full border border-zinc-700 hover:border-amber-500 font-bold transition" data-i18n="btnGallery">
-            شاهد أعمالنا
+          <a href="gallery.html" class="px-7 py-3.5 rounded-full border border-zinc-700 hover:border-amber-500 font-bold transition inline-flex items-center gap-2">
+            <i class="fa-solid fa-images"></i>
+            <span data-i18n="btnGallery">View Our Work</span>
           </a>
         </div>
 
         <div class="grid grid-cols-3 gap-4 mt-12 pt-8 border-t border-zinc-800">
           <div>
-            <p class="text-2xl font-extrabold gold-text" data-i18n="stat1Num">+10</p>
-            <p class="text-xs text-zinc-400 mt-1" data-i18n="stat1Label">سنوات خبرة</p>
+            <p class="text-2xl font-extrabold gold-text" data-i18n="stat1Num">+30</p>
+            <p class="text-xs text-zinc-400 mt-1" data-i18n="stat1Label">Years Experience</p>
           </div>
           <div>
             <p class="text-2xl font-extrabold gold-text" data-i18n="stat2Num">100%</p>
-            <p class="text-xs text-zinc-400 mt-1" data-i18n="stat2Label">مقاس مضبوط</p>
+            <p class="text-xs text-zinc-400 mt-1" data-i18n="stat2Label">Precision Fit</p>
           </div>
           <div>
-            <p class="text-2xl font-extrabold gold-text" data-i18n="stat3Num">سريع</p>
-            <p class="text-xs text-zinc-400 mt-1" data-i18n="stat3Label">التزام بالمواعيد</p>
+            <p class="text-2xl font-extrabold gold-text" data-i18n="stat3Num">Fast</p>
+            <p class="text-xs text-zinc-400 mt-1" data-i18n="stat3Label">On-Time Delivery</p>
           </div>
         </div>
       </div>
@@ -93,19 +99,22 @@
     <!-- Why Us -->
     <section class="bg-zinc-900/50 border-y border-zinc-800/80 py-16">
       <div class="max-w-6xl mx-auto px-4">
-        <h3 class="text-2xl md:text-3xl font-extrabold text-center mb-12" data-i18n="whyTitle">ليه تختار ترزي الحجاز؟</h3>
+        <h3 class="text-2xl md:text-3xl font-extrabold text-center mb-12" data-i18n="whyTitle">Why Choose Tarzi Elhegaz?</h3>
         <div class="grid md:grid-cols-3 gap-6">
           <div class="service-card bg-zinc-950 p-6 rounded-2xl border border-zinc-800">
-            <h4 class="font-bold text-lg text-amber-400 mb-2" data-i18n="why1Title">تفصيل حسب جسمك</h4>
-            <p class="text-zinc-400 text-sm leading-relaxed" data-i18n="why1Desc">مقاسات دقيقة وقَصّات عصرية (Slim / Classic Fit) تبرز أناقتك وتريحك في الحركة.</p>
+            <i class="fa-solid fa-ruler-vertical text-2xl text-amber-400 mb-4"></i>
+            <h4 class="font-bold text-lg text-amber-400 mb-2" data-i18n="why1Title">Tailored to Your Body</h4>
+            <p class="text-zinc-400 text-sm leading-relaxed" data-i18n="why1Desc">Exact measurements and modern cuts (Slim / Classic Fit) for maximum comfort and style.</p>
           </div>
           <div class="service-card bg-zinc-950 p-6 rounded-2xl border border-zinc-800">
-            <h4 class="font-bold text-lg text-amber-400 mb-2" data-i18n="why2Title">خامات وتشطيب عالي</h4>
-            <p class="text-zinc-400 text-sm leading-relaxed" data-i18n="why2Desc">بطانات ممتازة، خياطة نظيفة، واهتمام بالتفاصيل الصغيرة في الياقة والأساور.</p>
+            <i class="fa-solid fa-gem text-2xl text-amber-400 mb-4"></i>
+            <h4 class="font-bold text-lg text-amber-400 mb-2" data-i18n="why2Title">Premium Finishing</h4>
+            <p class="text-zinc-400 text-sm leading-relaxed" data-i18n="why2Desc">Quality linings, clean stitching, and attention to collar and cuff details.</p>
           </div>
           <div class="service-card bg-zinc-950 p-6 rounded-2xl border border-zinc-800">
-            <h4 class="font-bold text-lg text-amber-400 mb-2" data-i18n="why3Title">التزام في التسليم</h4>
-            <p class="text-zinc-400 text-sm leading-relaxed" data-i18n="why3Desc">بنحدد معاد واضح للبروفة والاستلام عشان تكون جاهز لمناسبتك بدون توتر.</p>
+            <i class="fa-solid fa-clock text-2xl text-amber-400 mb-4"></i>
+            <h4 class="font-bold text-lg text-amber-400 mb-2" data-i18n="why3Title">Reliable Turnaround</h4>
+            <p class="text-zinc-400 text-sm leading-relaxed" data-i18n="why3Desc">Clear fitting and delivery schedules so you are ready for your occasion stress-free.</p>
           </div>
         </div>
       </div>
@@ -115,10 +124,17 @@
   <!-- Footer -->
   <footer class="bg-zinc-950 border-t border-zinc-800 py-8">
     <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-zinc-400">
-      <p data-i18n="footerRights">جميع الحقوق محفوظة © 2026 ترزي الحجاز</p>
-      <div class="flex items-center gap-5">
-        <a href="https://wa.me/201005820656" target="_blank" class="hover:text-green-400 transition">WhatsApp: +20 100 582 0656</a>
-        <a href="https://www.facebook.com/profile.php?id=61573516030691" target="_blank" class="hover:text-blue-400 transition">Facebook</a>
+      <p data-i18n="footerRights">All rights reserved © 2026 Tarzi Elhegaz</p>
+      <div class="flex flex-wrap items-center justify-center gap-5">
+        <a href="https://maps.app.goo.gl/5F8RvKnyferoECnB8" target="_blank" class="hover:text-amber-400 transition inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-location-dot text-amber-400"></i> <span data-i18n="locationLabel">View on Google Maps</span>
+        </a>
+        <a href="https://wa.me/201005820656" target="_blank" class="hover:text-green-400 transition inline-flex items-center gap-1.5" dir="ltr">
+          <i class="fa-brands fa-whatsapp text-green-500"></i> +20 100 582 0656
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61573516030691" target="_blank" class="hover:text-blue-400 transition inline-flex items-center gap-1.5">
+          <i class="fa-brands fa-facebook text-blue-500"></i> Facebook
+        </a>
       </div>
     </div>
   </footer>
