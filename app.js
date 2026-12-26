@@ -1,73 +1,4 @@
 const translations = {
-  ar: {
-    brand: "ترزي الحجاز",
-    brandSub: "للتفصيل الراقي والبدل الرجالي",
-    navHome: "الرئيسية",
-    navServices: "الخدمات",
-    navGallery: "معرض الأعمال",
-    navBooking: "حجز موعد",
-    navAbout: "عن المحل",
-    heroBadge: "خياطة يدوية وتفصيل حسب المقاس",
-    heroTitle: "أناقتك تبدأ من ",
-    heroTitleGold: "تفصيل مضبوط",
-    heroDesc: "في ترزي الحجاز بنهتم بأدق تفاصيل البدلة، القميص، والبنطلون عشان تطلع بأفضل إطلالة كلاسيك أو كاجوال بمقاسك بالمللي.",
-    btnBook: "احجز مقاسك الآن",
-    btnGallery: "شاهد أعمالنا",
-    stat1Num: "+10",
-    stat1Label: "سنوات خبرة",
-    stat2Num: "100%",
-    stat2Label: "مقاس مضبوط",
-    stat3Num: "سريع",
-    stat3Label: "التزام بالمواعيد",
-    whyTitle: "ليه تختار ترزي الحجاز؟",
-    why1Title: "تفصيل حسب جسمك",
-    why1Desc: "مقاسات دقيقة وقَصّات عصرية (Slim / Classic Fit) تبرز أناقتك وتريحك في الحركة.",
-    why2Title: "خامات وتشطيب عالي",
-    why2Desc: "بطانات ممتازة، خياطة نظيفة، واهتمام بالتفاصيل الصغيرة في الياقة والأساور.",
-    why3Title: "التزام في التسليم",
-    why3Desc: "بنحدد معاد واضح للبروفة والاستلام عشان تكون جاهز لمناسبتك بدون توتر.",
-    servicesTitle: "خدماتنا في التفصيل والتعديل",
-    servicesSub: "كل اللي محتاجه عشان بدلتك أو قميصك يكونوا على مقاسك بالظبط",
-    s1Title: "تفصيل بدل كاملة",
-    s1Desc: "بدل أفراح، بدل شغل كلاسيك، وتوكسيدو بأحدث القَصّات.",
-    s2Title: "تفصيل قمصان رجالي",
-    s2Desc: "قمصان قطن على مقاسك مع اختيار شكل الياقة والأسورة.",
-    s3Title: "تفصيل بناطيل",
-    s3Desc: "بناطيل كلاسيك وجبردين بقَصّة مريحة ومضبوطة على الطول.",
-    s4Title: "تعديل وتضييق البدل",
-    s4Desc: "تظبيط الكتف، الوسط، الطول، والأكمام بدقة عالية كأنها متفصلة ليك.",
-    s5Title: "ترميم وإصلاح ملابس",
-    s5Desc: "تغيير سوست، بطانات، أو إصلاح القطوع بطريقة غير ملحوظة.",
-    s6Title: "تجهيز عرسان",
-    s6Desc: "باقات تفصيل وتعديل متكاملة ليوم فرحك بأولوية في التسليم.",
-    galleryTitle: "معرض الأعمال",
-    gallerySub: "لمحة من شغلنا وتفاصيل الخياطة في ترزي الحجاز",
-    gAll: "الكل",
-    gSuits: "بدل",
-    gShirts: "قمصان",
-    gDetails: "تفاصيل الخياطة",
-    bookingTitle: "احجز موعد أخذ مقاسات أو استشارة",
-    bookingSub: "املا البيانات وهيتحول طلبك فوراً لرسالة جاهزة على واتساب ترزي الحجاز",
-    lblName: "الاسم بالكامل",
-    phName: "اكتب اسمك هنا",
-    lblPhone: "رقم الموبايل",
-    phPhone: "01xxxxxxxxx",
-    lblService: "نوع الخدمة",
-    opt1: "تفصيل بدلة كاملة",
-    opt2: "تفصيل قميص / بنطلون",
-    opt3: "تعديل / تضييق بدلة",
-    opt4: "تجهيز عريس",
-    opt5: "استفسار عام",
-    lblDate: "الموعد المفضل (اختياري)",
-    lblNotes: "تفاصيل إضافية أو مقاسات مبدئية",
-    phNotes: "مثال: عندي فرح يوم كذا أو محتاج تعديل بدلة سوداء...",
-    btnSubmitWa: "إرسال الطلب على واتساب",
-    aboutTitle: "عن ترزي الحجاز",
-    aboutDesc1: "ترزي الحجاز هو مكانك المتخصص في التفصيل الرجالي وتعديل البدل باحترافية عالية. هدفنا دايماً إنك تخرج من المحل وإنت واثق في شكلك ومرتاح في لبسك.",
-    aboutDesc2: "سواء عندك مناسبة مهمة، محتاج بدلة شغل جديدة، أو عاوز تظبط بدلة موجودة عندك، بنشتغل على كل قطعة بعناية ودقة.",
-    contactInfo: "بيانات التواصل المباشر",
-    footerRights: "جميع الحقوق محفوظة © 2026 ترزي الحجاز"
-  },
   en: {
     brand: "Tarzi Elhegaz",
     brandSub: "Bespoke Men's Tailoring",
@@ -82,7 +13,7 @@ const translations = {
     heroDesc: "At Tarzi Elhegaz, we focus on every detail of your suit, shirt, and trousers to deliver a sharp classic or modern look tailored precisely to you.",
     btnBook: "Book a Fitting",
     btnGallery: "View Our Work",
-    stat1Num: "+10",
+    stat1Num: "+30",
     stat1Label: "Years Experience",
     stat2Num: "100%",
     stat2Label: "Precision Fit",
@@ -132,10 +63,81 @@ const translations = {
     phNotes: "e.g., Wedding date, fabric preference, or alteration details...",
     btnSubmitWa: "Send Request via WhatsApp",
     aboutTitle: "About Tarzi Elhegaz",
-    aboutDesc1: "Tarzi Elhegaz is your dedicated destination for bespoke men's tailoring and professional suit alterations. Our goal is for you to leave looking sharp and feeling confident.",
+    aboutDesc1: "With over 30 years of experience, Tarzi Elhegaz is your dedicated destination for bespoke men's tailoring and professional suit alterations. Our goal is for you to leave looking sharp and feeling confident.",
     aboutDesc2: "Whether you have a big event, need a new business suit, or want to refit an existing one, we handle every piece with care and precision.",
-    contactInfo: "Direct Contact",
+    contactInfo: "Direct Contact & Location",
+    locationLabel: "View on Google Maps",
     footerRights: "All rights reserved © 2026 Tarzi Elhegaz"
+  },
+  ar: {
+    brand: "ترزي الحجاز",
+    brandSub: "للتفصيل الراقي والبدل الرجالي",
+    navHome: "الرئيسية",
+    navServices: "الخدمات",
+    navGallery: "معرض الأعمال",
+    navBooking: "حجز موعد",
+    navAbout: "عن المحل",
+    heroBadge: "خياطة يدوية وتفصيل حسب المقاس",
+    heroTitle: "أناقتك تبدأ من ",
+    heroTitleGold: "تفصيل مضبوط",
+    heroDesc: "في ترزي الحجاز بنهتم بأدق تفاصيل البدلة، القميص، والبنطلون عشان تطلع بأفضل إطلالة كلاسيك أو كاجوال بمقاسك بالمللي.",
+    btnBook: "احجز مقاسك الآن",
+    btnGallery: "شاهد أعمالنا",
+    stat1Num: "+30",
+    stat1Label: "سنة خبرة",
+    stat2Num: "100%",
+    stat2Label: "مقاس مضبوط",
+    stat3Num: "سريع",
+    stat3Label: "التزام بالمواعيد",
+    whyTitle: "ليه تختار ترزي الحجاز؟",
+    why1Title: "تفصيل حسب جسمك",
+    why1Desc: "مقاسات دقيقة وقَصّات عصرية (Slim / Classic Fit) تبرز أناقتك وتريحك في الحركة.",
+    why2Title: "خامات وتشطيب عالي",
+    why2Desc: "بطانات ممتازة، خياطة نظيفة، واهتمام بالتفاصيل الصغيرة في الياقة والأساور.",
+    why3Title: "التزام في التسليم",
+    why3Desc: "بنحدد معاد واضح للبروفة والاستلام عشان تكون جاهز لمناسبتك بدون توتر.",
+    servicesTitle: "خدماتنا في التفصيل والتعديل",
+    servicesSub: "كل اللي محتاجه عشان بدلتك أو قميصك يكونوا على مقاسك بالظبط",
+    s1Title: "تفصيل بدل كاملة",
+    s1Desc: "بدل أفراح، بدل شغل كلاسيك، وتوكسيدو بأحدث القَصّات.",
+    s2Title: "تفصيل قمصان رجالي",
+    s2Desc: "قمصان قطن على مقاسك مع اختيار شكل الياقة والأسورة.",
+    s3Title: "تفصيل بناطيل",
+    s3Desc: "بناطيل كلاسيك وجبردين بقَصّة مريحة ومضبوطة على الطول.",
+    s4Title: "تعديل وتضييق البدل",
+    s4Desc: "تظبيط الكتف، الوسط، الطول، والأكمام بدقة عالية كأنها متفصلة ليك.",
+    s5Title: "ترميم وإصلاح ملابس",
+    s5Desc: "تغيير سوست، بطانات، أو إصلاح القطوع بطريقة غير ملحوظة.",
+    s6Title: "تجهيز عرسان",
+    s6Desc: "باقات تفصيل وتعديل متكاملة ليوم فرحك بأولوية في التسليم.",
+    galleryTitle: "معرض الأعمال",
+    gallerySub: "لمحة من شغلنا وتفاصيل الخياطة في ترزي الحجاز",
+    gAll: "الكل",
+    gSuits: "بدل",
+    gShirts: "قمصان",
+    gDetails: "تفاصيل الخياطة",
+    bookingTitle: "احجز موعد أخذ مقاسات أو استشارة",
+    bookingSub: "املا البيانات وهيتحول طلبك فوراً لرسالة جاهزة على واتساب ترزي الحجاز",
+    lblName: "الاسم بالكامل",
+    phName: "اكتب اسمك هنا",
+    lblPhone: "رقم الموبايل",
+    phPhone: "01xxxxxxxxx",
+    lblService: "نوع الخدمة",
+    opt1: "تفصيل بدلة كاملة",
+    opt2: "تفصيل قميص / بنطلون",
+    opt3: "تعديل / تضييق بدلة",
+    opt4: "تجهيز عريس",
+    opt5: "استفسار عام",
+    lblDate: "الموعد المفضل (اختياري)",
+    lblNotes: "تفاصيل إضافية أو مقاسات مبدئية",
+    phNotes: "مثال: عندي فرح يوم كذا أو محتاج تعديل بدلة سوداء...",
+    btnSubmitWa: "إرسال الطلب على واتساب",
+    aboutTitle: "عن ترزي الحجاز",
+    aboutDesc1: "بخبرة تمتد لأكثر من 30 سنة، ترزي الحجاز هو مكانك المتخصص في التفصيل الرجالي وتعديل البدل باحترافية عالية. هدفنا دايماً إنك تخرج من المحل وإنت واثق في شكلك ومرتاح في لبسك.",
+    aboutDesc2: "سواء عندك مناسبة مهمة، محتاج بدلة شغل جديدة، أو عاوز تظبط بدلة موجودة عندك، بنشتغل على كل قطعة بعناية ودقة.",
+    contactInfo: "بيانات التواصل والموقع",
+    locationLabel: "عرض الموقع على الخريطة",
+    footerRights: "جميع الحقوق محفوظة © 2026 ترزي الحجاز"
   }
 };
 
@@ -161,23 +163,24 @@ function applyLanguage(lang) {
 
   const langBtn = document.getElementById("langToggle");
   if (langBtn) {
-    langBtn.textContent = lang === "ar" ? "EN" : "عربي";
+    langBtn.innerHTML = lang === "en"
+      ? '<i class="fa-solid fa-globe"></i> <span>عربي</span>'
+      : '<i class="fa-solid fa-globe"></i> <span>EN</span>';
   }
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  const savedLang = localStorage.getItem("siteLang") || "ar";
+  const savedLang = localStorage.getItem("siteLang") || "en";
   applyLanguage(savedLang);
 
   const langBtn = document.getElementById("langToggle");
   if (langBtn) {
     langBtn.addEventListener("click", () => {
-      const current = localStorage.getItem("siteLang") || "ar";
-      applyLanguage(current === "ar" ? "en" : "ar");
+      const current = localStorage.getItem("siteLang") || "en";
+      applyLanguage(current === "en" ? "ar" : "en");
     });
   }
 
-  // Mobile menu toggle
   const menuBtn = document.getElementById("mobileMenuBtn");
   const mobileMenu = document.getElementById("mobileMenu");
   if (menuBtn && mobileMenu) {
