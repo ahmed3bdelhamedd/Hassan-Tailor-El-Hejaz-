@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ترزي الحجاز | Tarzi Elhegaz</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-zinc-950 text-zinc-100 min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 glass-nav bg-zinc-950/80 border-b border-zinc-800/80">
+    <div class="max-w-6xl mx-auto px-4 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="logo.jpg" alt="ترزي الحجاز" class="w-11 h-11 rounded-full object-cover border border-amber-500/50" />
+        <div>
+          <h1 class="font-extrabold text-lg leading-none gold-text" data-i18n="brand">ترزي الحجاز</h1>
+          <p class="text-xs text-zinc-400 mt-1" data-i18n="brandSub">للتفصيل الراقي والبدل الرجالي</p>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold">
+        <a href="index.html" class="text-amber-400" data-i18n="navHome">الرئيسية</a>
+        <a href="services.html" class="text-zinc-300 hover:text-amber-400 transition" data-i18n="navServices">الخدمات</a>
+        <a href="gallery.html" class="text-zinc-300 hover:text-amber-400 transition" data-i18n="navGallery">معرض الأعمال</a>
+        <a href="about.html" class="text-zinc-300 hover:text-amber-400 transition" data-i18n="navAbout">عن المحل</a>
+        <a href="booking.html" class="px-4 py-2 rounded-full bg-amber-500 text-zinc-950 font-bold hover:bg-amber-400 transition" data-i18n="navBooking">حجز موعد</a>
+        <button id="langToggle" class="px-3 py-1.5 rounded-lg border border-zinc-700 text-xs hover:border-amber-500 transition">EN</button>
+      </nav>
+
+      <div class="flex items-center gap-2 md:hidden">
+        <button id="langToggleMobile" onclick="document.getElementById('langToggle').click()" class="px-2.5 py-1.5 rounded-lg border border-zinc-700 text-xs">AR/EN</button>
+        <button id="mobileMenuBtn" class="p-2 rounded-lg border border-zinc-800 text-zinc-200">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden bg-zinc-900 border-b border-zinc-800 px-4 py-4 space-y-3 text-sm font-semibold">
+      <a href="index.html" class="block text-amber-400" data-i18n="navHome">الرئيسية</a>
+      <a href="services.html" class="block text-zinc-300" data-i18n="navServices">الخدمات</a>
+      <a href="gallery.html" class="block text-zinc-300" data-i18n="navGallery">معرض الأعمال</a>
+      <a href="about.html" class="block text-zinc-300" data-i18n="navAbout">عن المحل</a>
+      <a href="booking.html" class="block text-amber-400" data-i18n="navBooking">حجز موعد</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="flex-1">
+    <section class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center animate-fade-up">
+      <div>
+        <span class="inline-block px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold mb-6" data-i18n="heroBadge">
+          خياطة يدوية وتفصيل حسب المقاس
+        </span>
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">
+          <span data-i18n="heroTitle">أناقتك تبدأ من </span>
+          <span class="gold-text" data-i18n="heroTitleGold">تفصيل مضبوط</span>
+        </h2>
+        <p class="text-zinc-400 text-lg leading-relaxed mb-8" data-i18n="heroDesc">
+          في ترزي الحجاز بنهتم بأدق تفاصيل البدلة، القميص، والبنطلون عشان تطلع بأفضل إطلالة كلاسيك أو كاجوال بمقاسك بالمللي.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="booking.html" class="px-7 py-3.5 rounded-full bg-amber-500 text-zinc-950 font-bold hover:bg-amber-400 transition" data-i18n="btnBook">
+            احجز مقاسك الآن
+          </a>
+          <a href="gallery.html" class="px-7 py-3.5 rounded-full border border-zinc-700 hover:border-amber-500 font-bold transition" data-i18n="btnGallery">
+            شاهد أعمالنا
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-4 mt-12 pt-8 border-t border-zinc-800">
+          <div>
+            <p class="text-2xl font-extrabold gold-text" data-i18n="stat1Num">+10</p>
+            <p class="text-xs text-zinc-400 mt-1" data-i18n="stat1Label">سنوات خبرة</p>
+          </div>
+          <div>
+            <p class="text-2xl font-extrabold gold-text" data-i18n="stat2Num">100%</p>
+            <p class="text-xs text-zinc-400 mt-1" data-i18n="stat2Label">مقاس مضبوط</p>
+          </div>
+          <div>
+            <p class="text-2xl font-extrabold gold-text" data-i18n="stat3Num">سريع</p>
+            <p class="text-xs text-zinc-400 mt-1" data-i18n="stat3Label">التزام بالمواعيد</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative flex justify-center">
+        <div class="w-72 h-72 md:w-96 md:h-96 rounded-3xl bg-zinc-900 border border-amber-500/30 p-3 shadow-2xl overflow-hidden flex items-center justify-center">
+          <img src="logo.jpg" alt="Tarzi Elhegaz Logo" class="w-full h-full object-cover rounded-2xl" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="bg-zinc-900/50 border-y border-zinc-800/80 py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <h3 class="text-2xl md:text-3xl font-extrabold text-center mb-12" data-i18n="whyTitle">ليه تختار ترزي الحجاز؟</h3>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="service-card bg-zinc-950 p-6 rounded-2xl border border-zinc-800">
+            <h4 class="font-bold text-lg text-amber-400 mb-2" data-i18n="why1Title">تفصيل حسب جسمك</h4>
+            <p class="text-zinc-400 text-sm leading-relaxed" data-i18n="why1Desc">مقاسات دقيقة وقَصّات عصرية (Slim / Classic Fit) تبرز أناقتك وتريحك في الحركة.</p>
+          </div>
+          <div class="service-card bg-zinc-950 p-6 rounded-2xl border border-zinc-800">
+            <h4 class="font-bold text-lg text-amber-400 mb-2" data-i18n="why2Title">خامات وتشطيب عالي</h4>
+            <p class="text-zinc-400 text-sm leading-relaxed" data-i18n="why2Desc">بطانات ممتازة، خياطة نظيفة، واهتمام بالتفاصيل الصغيرة في الياقة والأساور.</p>
+          </div>
+          <div class="service-card bg-zinc-950 p-6 rounded-2xl border border-zinc-800">
+            <h4 class="font-bold text-lg text-amber-400 mb-2" data-i18n="why3Title">التزام في التسليم</h4>
+            <p class="text-zinc-400 text-sm leading-relaxed" data-i18n="why3Desc">بنحدد معاد واضح للبروفة والاستلام عشان تكون جاهز لمناسبتك بدون توتر.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-zinc-950 border-t border-zinc-800 py-8">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-zinc-400">
+      <p data-i18n="footerRights">جميع الحقوق محفوظة © 2026 ترزي الحجاز</p>
+      <div class="flex items-center gap-5">
+        <a href="https://wa.me/201005820656" target="_blank" class="hover:text-green-400 transition">WhatsApp: +20 100 582 0656</a>
+        <a href="https://www.facebook.com/profile.php?id=61573516030691" target="_blank" class="hover:text-blue-400 transition">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
