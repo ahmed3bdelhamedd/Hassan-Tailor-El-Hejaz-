@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الخدمات | ترزي الحجاز</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-zinc-950 text-zinc-100 min-h-screen flex flex-col">
+
+  <header class="sticky top-0 z-50 glass-nav bg-zinc-950/80 border-b border-zinc-800/80">
+    <div class="max-w-6xl mx-auto px-4 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="logo.jpg" alt="ترزي الحجاز" class="w-11 h-11 rounded-full object-cover border border-amber-500/50" />
+        <div>
+          <h1 class="font-extrabold text-lg leading-none gold-text" data-i18n="brand">ترزي الحجاز</h1>
+          <p class="text-xs text-zinc-400 mt-1" data-i18n="brandSub">للتفصيل الراقي والبدل الرجالي</p>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold">
+        <a href="index.html" class="text-zinc-300 hover:text-amber-400 transition" data-i18n="navHome">الرئيسية</a>
+        <a href="services.html" class="text-amber-400" data-i18n="navServices">الخدمات</a>
+        <a href="gallery.html" class="text-zinc-300 hover:text-amber-400 transition" data-i18n="navGallery">معرض الأعمال</a>
+        <a href="about.html" class="text-zinc-300 hover:text-amber-400 transition" data-i18n="navAbout">عن المحل</a>
+        <a href="booking.html" class="px-4 py-2 rounded-full bg-amber-500 text-zinc-950 font-bold hover:bg-amber-400 transition" data-i18n="navBooking">حجز موعد</a>
+        <button id="langToggle" class="px-3 py-1.5 rounded-lg border border-zinc-700 text-xs hover:border-amber-500 transition">EN</button>
+      </nav>
+      <div class="flex items-center gap-2 md:hidden">
+        <button onclick="document.getElementById('langToggle').click()" class="px-2.5 py-1.5 rounded-lg border border-zinc-700 text-xs">AR/EN</button>
+        <button id="mobileMenuBtn" class="p-2 rounded-lg border border-zinc-800 text-zinc-200">☰</button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-zinc-900 border-b border-zinc-800 px-4 py-4 space-y-3 text-sm font-semibold">
+      <a href="index.html" class="block text-zinc-300" data-i18n="navHome">الرئيسية</a>
+      <a href="services.html" class="block text-amber-400" data-i18n="navServices">الخدمات</a>
+      <a href="gallery.html" class="block text-zinc-300" data-i18n="navGallery">معرض الأعمال</a>
+      <a href="about.html" class="block text-zinc-300" data-i18n="navAbout">عن المحل</a>
+      <a href="booking.html" class="block text-amber-400" data-i18n="navBooking">حجز موعد</a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl mx-auto px-4 py-14 animate-fade-up">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-extrabold gold-text mb-3" data-i18n="servicesTitle">خدماتنا في التفصيل والتعديل</h2>
+      <p class="text-zinc-400" data-i18n="servicesSub">كل اللي محتاجه عشان بدلتك أو قميصك يكونوا على مقاسك بالظبط</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="service-card bg-zinc-900/70 p-7 rounded-2xl border border-zinc-800">
+        <div class="text-2xl mb-3">🧥</div>
+        <h3 class="font-bold text-xl mb-2" data-i18n="s1Title">تفصيل بدل كاملة</h3>
+        <p class="text-zinc-400 text-sm" data-i18n="s1Desc">بدل أفراح، بدل شغل كلاسيك، وتوكسيدو بأحدث القَصّات.</p>
+      </div>
+      <div class="service-card bg-zinc-900/70 p-7 rounded-2xl border border-zinc-800">
+        <div class="text-2xl mb-3">👔</div>
+        <h3 class="font-bold text-xl mb-2" data-i18n="s2Title">تفصيل قمصان رجالي</h3>
+        <p class="text-zinc-400 text-sm" data-i18n="s2Desc">قمصان قطن على مقاسك مع اختيار شكل الياقة والأسورة.</p>
+      </div>
+      <div class="service-card bg-zinc-900/70 p-7 rounded-2xl border border-zinc-800">
+        <div class="text-2xl mb-3">👖</div>
+        <h3 class="font-bold text-xl mb-2" data-i18n="s3Title">تفصيل بناطيل</h3>
+        <p class="text-zinc-400 text-sm" data-i18n="s3Desc">بناطيل كلاسيك وجبردين بقَصّة مريحة ومضبوطة على الطول.</p>
+      </div>
+      <div class="service-card bg-zinc-900/70 p-7 rounded-2xl border border-zinc-800">
+        <div class="text-2xl mb-3">✂️</div>
+        <h3 class="font-bold text-xl mb-2" data-i18n="s4Title">تعديل وتضييق البدل</h3>
+        <p class="text-zinc-400 text-sm" data-i18n="s4Desc">تظبيط الكتف، الوسط، الطول، والأكمام بدقة عالية كأنها متفصلة ليك.</p>
+      </div>
+      <div class="service-card bg-zinc-900/70 p-7 rounded-2xl border border-zinc-800">
+        <div class="text-2xl mb-3">🧵</div>
+        <h3 class="font-bold text-xl mb-2" data-i18n="s5Title">ترميم وإصلاح ملابس</h3>
+        <p class="text-zinc-400 text-sm" data-i18n="s5Desc">تغيير سوست، بطانات، أو إصلاح القطوع بطريقة غير ملحوظة.</p>
+      </div>
+      <div class="service-card bg-zinc-900/70 p-7 rounded-2xl border border-zinc-800">
+        <div class="text-2xl mb-3">👑</div>
+        <h3 class="font-bold text-xl mb-2" data-i18n="s6Title">تجهيز عرسان</h3>
+        <p class="text-zinc-400 text-sm" data-i18n="s6Desc">باقات تفصيل وتعديل متكاملة ليوم فرحك بأولوية في التسليم.</p>
+      </div>
+    </div>
+
+    <div class="text-center mt-12">
+      <a href="booking.html" class="inline-block px-8 py-3.5 rounded-full bg-amber-500 text-zinc-950 font-bold hover:bg-amber-400 transition" data-i18n="btnBook">احجز مقاسك الآن</a>
+    </div>
+  </main>
+
+  <footer class="bg-zinc-950 border-t border-zinc-800 py-8">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-zinc-400">
+      <p data-i18n="footerRights">جميع الحقوق محفوظة © 2026 ترزي الحجاز</p>
+      <div class="flex items-center gap-5">
+        <a href="https://wa.me/201005820656" target="_blank" class="hover:text-green-400 transition">WhatsApp: +20 100 582 0656</a>
+        <a href="https://www.facebook.com/profile.php?id=61573516030691" target="_blank" class="hover:text-blue-400 transition">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
